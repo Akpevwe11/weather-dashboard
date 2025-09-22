@@ -1,0 +1,124 @@
+.forecast {
+    background: rgba(255, 255, 255, 0.95);
+    border-radius: 20px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+    backdrop-filter: blur(10px);
+}
+
+.forecast-title {
+    font-size: 1.5rem;
+    font-weight: 700;
+    color: #333;
+    margin-bottom: 25px;
+    text-align: center;
+}
+
+.forecast-container {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 20px;
+}
+
+.forecast-day {
+    background: rgba(102, 126, 234, 0.05);
+    border-radius: 15px;
+    padding: 20px;
+    text-align: center;
+    transition: all 0.3s ease;
+    border: 1px solid rgba(102, 126, 234, 0.1);
+}
+
+.forecast-day:hover {
+    background: rgba(102, 126, 234, 0.1);
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.forecast-date {
+    font-size: 1rem;
+    font-weight: 600;
+    color: #333;
+    margin-bottom: 15px;
+}
+
+.forecast-icon {
+    color: #667eea;
+    margin-bottom: 15px;
+    display: flex;
+    justify-content: center;
+}
+
+.forecast-description {
+    font-size: 0.9rem;
+    color: #666;
+    margin-bottom: 15px;
+    text-transform: capitalize;
+}
+
+.forecast-temps {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-bottom: 15px;
+}
+
+.temp-max {
+    font-size: 1.3rem;
+    font-weight: 700;
+    color: #333;
+}
+
+.temp-min {
+    font-size: 1.1rem;
+    font-weight: 500;
+    color: #666;
+}
+
+.forecast-details {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.forecast-detail {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    font-size: 0.85rem;
+    color: #666;
+}
+
+.forecast-detail svg {
+    color: #667eea;
+}
+
+@media (max-width: 768px) {
+    .forecast {
+        padding: 20px;
+    }
+
+    .forecast-container {
+        grid-template-columns: 1fr;
+        gap: 15px;
+    }
+
+    .forecast-day {
+        padding: 15px;
+    }
+
+    .forecast-details {
+        gap: 15px;
+    }
+}
+
+@media (max-width: 480px) {
+    .forecast-temps {
+        gap: 10px;
+    }
+
+    .forecast-details {
+        flex-direction: column;
+        gap: 8px;
+    }
+}
